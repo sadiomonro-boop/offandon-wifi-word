@@ -27,7 +27,7 @@
  "per_trial_latency_ms": "n/a \u2014 program writes one static word, runs in <1s",
  "red_team_items": "4 items: (1) house anchors are sealed \u2014 cannot verify OffAndOn is not byte-identical to an anchor; accepted, anchors are common reference words and OffAndOn had 0 occurrences in the 4,248-entry field survey. (2) Proxy blind test lost 0/2 to Ghosting; accepted \u2014 Ghosting has 205 duplicates so it is unwinnable on earlier-receipt tie-break, and OffAndOn beat both other references 2/2. (3) README rank/reward badge URLs follow the RULES.txt pattern exactly but were not rendered live in a browser; accepted, coordinator to confirm at submit. (4) main.ts relies on Node type stripping (erasable syntax only, no enums/namespaces); accepted \u2014 harness runtime is node22 and the kit targets Node 22.18+ where .ts runs directly.",
  "tiebreak_metric": "playoff games won, then smaller text (8 bytes \u2014 small), then earlier receipt",
- "time_used_min": 30,
+ "time_used_min": 12,
  "title": "OffAndOn \u2014 One Word for Your Wi-Fi",
  "total_final_time_s": "<2",
  "word": "OffAndOn",
