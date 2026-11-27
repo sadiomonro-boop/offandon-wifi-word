@@ -1,0 +1,36 @@
+{
+ "anchor": "n/a \u2014 GitHub repository entry (not a source bundle); repo created after the competition opened 2026-11-24, no drand anchor applies",
+ "authorship_estimate_pct": 100,
+ "blind_test": {
+  "model": "Groq openai/gpt-oss-120b (weak proxy, directional only)",
+  "pairs": {
+   "vs Buffering": "2/2",
+   "vs Ghosting": "0/2",
+   "vs NoBars": "2/2"
+  },
+  "total": "4/6"
+ },
+ "checks_passed": "own gate verification 5/5 (UTF-8, 1-20 chars, single word, no trailing newline, not whitespace-only); kit CLI `makefun check` NOT run \u2014 the kit tarball failed an execution-risk check in this session, so the CLI was not executed; the coordinator must run `makefun check` at bundle time",
+ "commit": "PENDING",
+ "competition": "u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72",
+ "cutoff_gap": "unknown until the dev grade lands; final heat takes the top 500 on the dev board plus every unrated valid entry, so an unrated valid entry is still judged in the final",
+ "dev_rank": "unrated",
+ "dev_score": "no dev score yet \u2014 server grades after submit; own blind test (Groq gpt-oss-120b proxy, published judge brief, both orders): OffAndOn 4/6 \u2014 beat Buffering 2/2, beat NoBars 2/2, lost to Ghosting 0/2",
+ "escrow": "$2.00 held = amount, claimed 0, status open; acceptingSubmissions true; deadline 2026-11-28T11:35:00Z (28 Nov 2026 18:35 WIB); quota can_submit true, day cap 5 left, hard limit 40 left",
+ "field_survey": "all 4,248 submission titles surveyed: OffAndOn 0 occurrences in any form (exact, case-insensitive, hyphenated, spaced, reversed OnOff); crowded words avoided: Ghosting 205, Gaslighting 151, Buffering 64, Peekaboo 70, Situationship 36",
+ "kit_verification": "fresh kit downloaded 27 Nov 2026; 8/8 files match the server manifest byte-for-byte (bundle_sha256 2860d7a14253c47070075c8fb98b1f7bf3dbd79b01ac7b66b56205289c936f4c)",
+ "lessons_cited": [
+  "Judged / subjective: Read the judge criteria in RULES.txt first; build to them, not to taste.",
+  "All types: Check quota (can_submit) BEFORE spending build effort.",
+  "Race / live: When the dev score saturates at the maximum, the tie-break decides the rank \u2014 read the tie-break rule before optimising quality further."
+ ],
+ "per_trial_latency_ms": "n/a \u2014 program writes one static word, runs in <1s",
+ "red_team_items": "4 items: (1) house anchors are sealed \u2014 cannot verify OffAndOn is not byte-identical to an anchor; accepted, anchors are common reference words and OffAndOn had 0 occurrences in the 4,248-entry field survey. (2) Proxy blind test lost 0/2 to Ghosting; accepted \u2014 Ghosting has 205 duplicates so it is unwinnable on earlier-receipt tie-break, and OffAndOn beat both other references 2/2. (3) README rank/reward badge URLs follow the RULES.txt pattern exactly but were not rendered live in a browser; accepted, coordinator to confirm at submit. (4) main.ts relies on Node type stripping (erasable syntax only, no enums/namespaces); accepted \u2014 harness runtime is node22 and the kit targets Node 22.18+ where .ts runs directly.",
+ "tiebreak_metric": "playoff games won, then smaller text (8 bytes \u2014 small), then earlier receipt",
+ "time_used_min": 30,
+ "title": "OffAndOn \u2014 One Word for Your Wi-Fi",
+ "total_final_time_s": "<2",
+ "word": "OffAndOn",
+ "word_bytes": 8,
+ "word_chars": 8
+}
